@@ -1,0 +1,15 @@
+{
+  "title": "Neuro-Symbolic Hallucination Firewall Paper",
+  "summary": "Generated a 13-page LaTeX paper on verified epistemic stratum separation for hallucination-bounded neuro-symbolic reasoning. Sections written: Introduction with four contributions, Related Work (neuro-symbolic reasoning, defeasible argumentation, commonsense/benchmarks), Methods (Document Extraction Engine, Span Verifier, Prolog Reasoning Engine, Abduction Engine, Three-Tier Defeasible Resolver, Audibility Tracer), Experiments (baselines, ablations, projected results table, Span Verifier precision analysis, A-stratum activation), Discussion (interpretation plus five limitation paragraphs), and Conclusion with future work. All four figures included: fig1_v0.jpg full-width architecture on page 3 (figure*), fig2_v0.jpg single-column Span Verifier flow on page 5, fig3_v0.jpg single-column retraction priority lattice on page 7, fig4_v0.jpg full-width results chart on page 10. Bibliography: 16 entries in references.bib — 13 fetched via aii_semscholar_bib__fetch, Dalvi2021 fetched on arXiv retry, Sap2019 and Modgil2014 written by hand from verified sources. Compilation: four-pass pdflatex/bibtex/pdflatex/pdflatex, no errors. Verification: grep -c includegraphics = 4 matching available figures; paper.pdf exists at 1,399,469 bytes. Visual review of all 13 pages at 150 DPI confirmed clean layout, correct figure placement, no cut-off text, readable table with booktabs formatting.",
+  "out_expected_files": {
+    "paper_tex_path": "paper.tex",
+    "paper_pdf_path": "paper.pdf",
+    "references_bib_path": "references.bib",
+    "figure_paths": [
+      "figures/fig1_v0.jpg",
+      "figures/fig2_v0.jpg",
+      "figures/fig3_v0.jpg",
+      "figures/fig4_v0.jpg"
+    ]
+  }
+}

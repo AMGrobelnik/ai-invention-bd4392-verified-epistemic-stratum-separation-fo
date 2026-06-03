@@ -1,0 +1,136 @@
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Clark et~al.(2020)Clark, Tafjord, and Richardson]{Clark2020}
+Peter Clark, Oyvind Tafjord, and Kyle Richardson.
+\newblock Transformers as soft reasoners over language.
+\newblock In \emph{International Joint Conference on Artificial Intelligence},
+  pages 3882--3890, 2020.
+\newblock \doi{10.24963/ijcai.2020/537}.
+
+\bibitem[Cotnareanu et~al.(2026)Cotnareanu, Ch{\'e}telat, Zhang, and
+  Coates]{Cotnareanu2026}
+Joseph Cotnareanu, Didier Ch{\'e}telat, Yingxue Zhang, and Mark Coates.
+\newblock A balanced neuro-symbolic approach for commonsense abductive logic.
+\newblock \emph{ArXiv}, abs/2601.18595, 2026.
+\newblock \doi{10.48550/arXiv.2601.18595}.
+
+\bibitem[Dalvi et~al.(2021)Dalvi, Jansen, Tafjord, Xie, Smith, Pipatanangkura,
+  and Clark]{Dalvi2021}
+Bhavana Dalvi, Peter~Alexander Jansen, Oyvind Tafjord, Zhengnan Xie, Hannah
+  Smith, Leighanna Pipatanangkura, and Peter Clark.
+\newblock Explaining answers with entailment trees.
+\newblock In \emph{Conference on Empirical Methods in Natural Language
+  Processing}, pages 7358--7370, 2021.
+\newblock \doi{10.18653/v1/2021.emnlp-main.585}.
+
+\bibitem[Dung(1995)]{Dung1995}
+Phan~Minh Dung.
+\newblock On the acceptability of arguments and its fundamental role in
+  nonmonotonic reasoning, logic programming and n-person games.
+\newblock \emph{Artificial Intelligence}, 77:\penalty0 321--358, 1995.
+\newblock \doi{10.1016/0004-3702(94)00041-X}.
+
+\bibitem[Fang et~al.(2025)Fang, Li, Chen, and Liao]{Fang2025}
+Xiaotong Fang, Zhaoqun Li, Chen Chen, and Beishui Liao.
+\newblock Llm-aspic+: A neuro-symbolic framework for defeasible reasoning.
+\newblock In \emph{European Conference on Artificial Intelligence}, pages
+  1567--1574, 2025.
+\newblock \doi{10.3233/FAIA250981}.
+
+\bibitem[Han et~al.(2022)Han, Schoelkopf, Zhao, Qi, Riddell, Benson, Sun,
+  Zubova, Qiao, Burtell, Peng, Fan, Liu, Wong, Sailor, Ni, Nan, Kasai, Yu,
+  Zhang, Joty, Fabbri, Kryscinski, Lin, Xiong, and Radev]{Han2022}
+Simeng Han, Hailey Schoelkopf, Yilun Zhao, Zhenting Qi, Martin Riddell, Luke
+  Benson, Lucy Sun, Ekaterina Zubova, Yujie Qiao, Matthew Burtell, David Peng,
+  Jonathan Fan, Yixin Liu, Brian Wong, Malcolm Sailor, Ansong Ni, Linyong Nan,
+  Jungo Kasai, Tao Yu, Rui Zhang, Shafiq Joty, Alexander Fabbri, Wojciech
+  Kryscinski, Xi~Victoria Lin, Caiming Xiong, and Dragomir Radev.
+\newblock Folio: Natural language reasoning with first-order logic.
+\newblock In \emph{Conference on Empirical Methods in Natural Language
+  Processing}, 2022.
+\newblock \doi{10.48550/arXiv.2209.00840}.
+
+\bibitem[He et~al.(2021)He, Liu, Gao, and Chen]{He2021}
+Pengcheng He, Xiaodong Liu, Jianfeng Gao, and Weizhu Chen.
+\newblock Deberta: Decoding-enhanced bert with disentangled attention.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Kazemi et~al.(2023)Kazemi, Yuan, Bhatia, Kim, Xu, Imbrasaite, and
+  Ramachandran]{Kazemi2023}
+Mehran Kazemi, Quan Yuan, Deepti Bhatia, Najoung Kim, Xin Xu, Vaiva Imbrasaite,
+  and Deepak Ramachandran.
+\newblock Boardgameqa: A dataset for natural language reasoning with
+  contradictory information.
+\newblock In \emph{Neural Information Processing Systems}, 2023.
+\newblock \doi{10.48550/arXiv.2306.07934}.
+
+\bibitem[Lee and Hwang(2024)]{Lee2024}
+Jinu Lee and Wonseok Hwang.
+\newblock Symba: Symbolic backward chaining for structured natural language
+  reasoning.
+\newblock In \emph{North American Chapter of the Association for Computational
+  Linguistics}, pages 2468--2484, 2024.
+\newblock \doi{10.18653/v1/2025.naacl-long.124}.
+
+\bibitem[Lewis et~al.(2020)Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal,
+  K{\"u}ttler, Lewis, tau Yih, Rockt{\"a}schel, Riedel, and Kiela]{Lewis2020}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir
+  Karpukhin, Naman Goyal, Heinrich K{\"u}ttler, Mike Lewis, Wen tau Yih, Tim
+  Rockt{\"a}schel, Sebastian Riedel, and Douwe Kiela.
+\newblock Retrieval-augmented generation for knowledge-intensive nlp tasks.
+\newblock In \emph{Neural Information Processing Systems}, 2020.
+
+\bibitem[Modgil and Prakken(2014)]{Modgil2014}
+Sanjay Modgil and Henry Prakken.
+\newblock The aspic+ framework for structured argumentation: A tutorial.
+\newblock \emph{Argument and Computation}, 5\penalty0 (1):\penalty0 31--62,
+  2014.
+
+\bibitem[Olausson et~al.(2023)Olausson, Gu, Lipkin, Zhang, Solar-Lezama,
+  Tenenbaum, and Levy]{Olausson2023}
+Theo~X. Olausson, Alex Gu, Benjamin Lipkin, Cedegao~E. Zhang, Armando
+  Solar-Lezama, Josh Tenenbaum, and Roger Levy.
+\newblock Linc: A neurosymbolic approach for logical reasoning by combining
+  language models with first-order logic provers.
+\newblock In \emph{Conference on Empirical Methods in Natural Language
+  Processing}, pages 5153--5176, 2023.
+\newblock \doi{10.18653/v1/2023.emnlp-main.313}.
+
+\bibitem[Sap et~al.(2019)Sap, Bras, Allaway, Bhagavatula, Lourie, Rashkin,
+  Roof, Smith, and Choi]{Sap2019}
+Maarten Sap, Ronan~Le Bras, Emily Allaway, Chandra Bhagavatula, Nicholas
+  Lourie, Hannah Rashkin, Brendan Roof, Noah~A. Smith, and Yejin Choi.
+\newblock Atomic: An atlas of machine commonsense for if-then reasoning.
+\newblock In \emph{AAAI Conference on Artificial Intelligence}, pages
+  3027--3035, 2019.
+
+\bibitem[Speer et~al.(2017)Speer, Chin, and Havasi]{Speer2017}
+Robyn Speer, Joshua Chin, and Catherine Havasi.
+\newblock Conceptnet 5.5: An open multilingual graph of general knowledge.
+\newblock In \emph{AAAI Conference on Artificial Intelligence}, pages
+  4444--4451, 2017.
+\newblock \doi{10.1609/aaai.v31i1.11164}.
+
+\bibitem[Sprague et~al.(2023)Sprague, Ye, Bostrom, Chaudhuri, and
+  Durrett]{Sprague2023}
+Zayne Sprague, Xi~Ye, Kaj Bostrom, Swarat Chaudhuri, and Greg Durrett.
+\newblock Musr: Testing the limits of chain-of-thought with multistep soft
+  reasoning.
+\newblock \emph{ArXiv}, abs/2310.16049, 2023.
+\newblock \doi{10.48550/arXiv.2310.16049}.
+
+\bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Chi, Xia, Le, and
+  Zhou]{Wei2022}
+Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed~H. Chi, Fei Xia,
+  Quoc Le, and Denny Zhou.
+\newblock Chain of thought prompting elicits reasoning in large language
+  models.
+\newblock In \emph{Neural Information Processing Systems}, 2022.
+\newblock \doi{10.52202/068431-1800}.
+
+\end{thebibliography}
